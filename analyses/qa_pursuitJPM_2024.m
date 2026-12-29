@@ -31,7 +31,7 @@ function [visdp, visds, sacdp, sacds, vmi, STI, baseFR] = qa_pursuitJPM_2024(fil
 % SETS{1} = pursuit speeds
 % SETS{2} = pursuit angles
 % SETS{3) = jump types
-SETS = {[10,20], [0:45:315], [-1,0,1]};
+SETS = {[20], [0:45:315], [-1]};
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 if (nargin < 3)
@@ -287,7 +287,7 @@ if (h > 0)
 %     title(['SacDir: ',dpt,', Sel: ',dst,', STI: ',dsti]);
 %     prettyFig
     
-    saveas(f1,sprintf('qa_figs/%s_unit%d_stimOnset.png',filename,sortcode),'png')
+    %saveas(f1,sprintf('qa_figs/%s_unit%d_stimOnset.png',filename,sortcode),'png')
     %saveas(f2,sprintf('qa_figs/%s_unit%d_saccOnset.png',filename,sortcode),'png')
 end
 end

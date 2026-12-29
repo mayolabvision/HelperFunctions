@@ -109,9 +109,9 @@ for I=1:length(tstops)
             sactime=tcodes(find(tcodes(:,2)==141),3);
             sactime = sactime(1);
         else
-            stimtime=tcodes(find(tcodes(:,2)==166),3);
+            stimtime=tcodes(find(tcodes(:,2)==31791),3); %166
             stimtime = stimtime(1);
-            sactime = tcodes(find(tcodes(:,2)==166),3);
+            sactime = tcodes(find(tcodes(:,2)==31791),3); %166
             sactime = sactime(1) + (110/1000);
         end
         % all nev codes

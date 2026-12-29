@@ -30,7 +30,7 @@ function [visdp, visds, sacdp, sacds, vmi, STI, baseFR] = qa_dirmemJPM_2023(file
 % conditions in the order of appearance in xml file
 % SETS{1} = saccade amplitudes
 % SETS{2} = saccade angles
-SETS = {[150,200], [0:45:315]};
+SETS = {[20], [0:45:315]};
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 if (nargin < 3)
