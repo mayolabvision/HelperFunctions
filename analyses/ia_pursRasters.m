@@ -57,7 +57,7 @@ function ia_pursRasters(data,varargin)
 
     if isempty(CLUSTER)
         if ~isnan(JOB_ID)
-            all_units = clusts_all + 1;
+            all_units = (1:numel(clusts_all))'; % rows, not cluster_ids, since ids can have gaps
             % Split into 50 chunks as a cell array
             chunks = arrayfun(@(i) all_units(...
                 floor((i-1)*numel(all_units)/N_CHUNKS)+1 : ...
